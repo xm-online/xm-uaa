@@ -1,5 +1,6 @@
 package com.icthh.xm.uaa.security;
 
+import com.icthh.xm.commons.logging.aop.IgnoreLogginAspect;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.oauth2.common.OAuth2AccessToken;
 import org.springframework.security.oauth2.common.OAuth2RefreshToken;
@@ -8,6 +9,7 @@ import org.springframework.security.oauth2.provider.token.store.JwtTokenStore;
 import org.springframework.stereotype.Service;
 
 @Service
+@IgnoreLogginAspect
 @RequiredArgsConstructor
 public class CustomizableLepTokenStorageImpl implements CustomizableLepTokenStorage {
 
